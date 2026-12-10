@@ -8,13 +8,13 @@
 #
 # Usage:
 #   ./install.sh                      # install (copy) into ~/.claude/skills/claud
-#   curl -fsSL https://raw.githubusercontent.com/Hainrixz/claude-skill/main/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/soyenriquerocha/claude-skill/main/install.sh | bash
 #   CLAUD_LINK=1 ./install.sh         # symlink instead of copy (dev mode; from a local clone)
 #   ./install.sh --uninstall          # remove the installed skill
 #
 set -euo pipefail
 
-REPO_URL="https://github.com/Hainrixz/claude-skill.git"
+REPO_URL="https://github.com/soyenriquerocha/claude-skill.git"
 SKILLS_DIR="$HOME/.claude/skills"
 DEST="$SKILLS_DIR/claud"
 
